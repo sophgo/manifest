@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="origin" fetch="git@github.com:sophgo/" review="git@github.com:sophgo/"/>
+  
+  <default remote="origin" revision="edge_dev" sync-j="4"/>
+  
+  <project name="bootloader-arm64" path="ubuntu/bootloader-arm64" revision="11680a807bc4e31dec2ef37f8498344b62585992" upstream="edge_dev" dest-branch="edge_dev"/>
+  <project name="build" revision="a8449cfbcb92008218f456f465d063d3605dcb7a" upstream="edge_dev" dest-branch="edge_dev"/>
+  <project name="cvi_rtsp" revision="5f22e785dbe0480677380b65612c5d57d7c94c8a" upstream="master" dest-branch="master"/>
+  <project name="host-tools" revision="103c66f126fa98fcaa8b54f37fa06f6b293fd074" upstream="master" dest-branch="master"/>
+  <project name="isp" path="middleware/v2/modules/isp" revision="fe5a622def8787db35cb55d34aaae375156184c8" upstream="edge_dev" dest-branch="edge_dev"/>
+  <project name="isp_tuning" revision="bf0a2ae27a56ffdfb6e4dc64cd1073c20e9b75b0" upstream="edge_dev" dest-branch="edge_dev"/>
+  <project name="libsophav" path="libsophon/libsophav" revision="cf46617226d90f4310df34e927a0284487cec18a" upstream="edge_dev" dest-branch="edge_dev"/>
+  <project name="libsophav" path="sophon_media/libsophav" revision="cf46617226d90f4310df34e927a0284487cec18a" upstream="edge_dev" dest-branch="edge_dev"/>
+  <project name="libsophon" revision="422eefdda9ac184e0f44f76827b6725bef65c8ad" upstream="edge_dev" dest-branch="edge_dev"/>
+  <project name="linux-common" revision="7740b77fc0da446ecec3d585a73063754797da74" upstream="linux-6.12.y" dest-branch="linux-6.12.y"/>
+  <project name="linux_5.10" revision="afce86c01c7b5a70e9945db8bb308a1511dd543c" upstream="edge_dev" dest-branch="edge_dev"/>
+  <project name="middleware" revision="5079030472eefae5386817889728a90b4d575bbe" upstream="edge_dev" dest-branch="edge_dev"/>
+  <project name="osdrv" revision="67f31264c1a869da12b2f5ca6c6df76260c8eaff" upstream="edge_dev" dest-branch="edge_dev"/>
+  <project name="oss" revision="a9b8282e46bcacb02cf2592c81ac4d5a58cb8e05" upstream="master" dest-branch="master"/>
+  <project name="ramdisk" revision="c33cf07b96d3d4f6dded7dd3ea87959444e3c0ab" upstream="edge_dev" dest-branch="edge_dev"/>
+  <project name="sophon_media" revision="77c8d68fe290bab063c735b80094d5a549646658" upstream="edge_dev" dest-branch="edge_dev"/>
+  <project name="trusted-firmware-a" revision="f69b7711ca7f964d7f1eff3b732e19e724490e74" upstream="edge_dev" dest-branch="edge_dev"/>
+  <project name="u-boot-2021.10" revision="72cef96a417c55808f998dc527f1b662e0c94306" upstream="edge_dev" dest-branch="edge_dev"/>
+</manifest>
