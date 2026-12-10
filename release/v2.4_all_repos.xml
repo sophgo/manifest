@@ -5,7 +5,7 @@
   <default remote="origin" revision="edge_dev" sync-j="4"/>
   
   <project name="bootloader-arm64" path="ubuntu/bootloader-arm64" revision="039a8b0b43b4a97eca4f3195467bd817f949408e" upstream="edge_dev" dest-branch="edge_dev"/>
-  <project name="build" revision="efd95175cd88f64f47a5a04095c3727ee47e2f8c" upstream="edge_dev" dest-branch="edge_dev"/>
+  <project name="build" revision="d6209be214a59ceb8ed58f2e2a5ebe74ec81f2e5" upstream="edge_dev" dest-branch="edge_dev"/>
   <project name="cvi_rtsp" revision="d8bb41f07f197afe1652e9774a154dcd5c7f9bda" upstream="master" dest-branch="master"/>
   <project name="host-tools" revision="103c66f126fa98fcaa8b54f37fa06f6b293fd074" upstream="master" dest-branch="master"/>
   <project name="isp" path="middleware/v2/modules/isp" revision="48cbf69d43a7f5bfd98dc8eeeacf5c5525172ddf" upstream="edge_dev" dest-branch="edge_dev"/>
@@ -20,6 +20,6 @@
   <project name="oss" revision="a9b8282e46bcacb02cf2592c81ac4d5a58cb8e05" upstream="master" dest-branch="master"/>
   <project name="ramdisk" revision="52dac06e5acd8be99d12d9295d0b7c6ac1f28b6f" upstream="edge_dev" dest-branch="edge_dev"/>
   <project name="sophon_media" revision="e958b177ae540331e4b3e246d4b445d4b22b2f61" upstream="edge_dev" dest-branch="edge_dev"/>
-  <project name="trusted-firmware-a" revision="321a6a14e6342eb817c1e868fbae9b50fe0713d8" upstream="edge_dev" dest-branch="edge_dev"/>
-  <project name="u-boot-2021.10" revision="5d8f2088938378c22db89a32b7399e5bb4749960" upstream="edge_dev" dest-branch="edge_dev"/>
+  <project name="trusted-firmware-a" revision="0d0735bbef823d9b70f9f3ceca15130b8b26e077" upstream="edge_dev" dest-branch="edge_dev"/>
+  <project name="u-boot-2021.10" revision="c2a9a2a23bc3953d3355aa96ab6e24f6bc1758e7" upstream="edge_dev" dest-branch="edge_dev"/>
 </manifest>
