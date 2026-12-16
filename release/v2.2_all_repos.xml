@@ -17,7 +17,7 @@
   <project name="libsophav" path="sophon_media/libsophav" revision="3d0658d6b287a33baa3ab26661f80b957791a755" upstream="bm1688_v2.2" dest-branch="bm1688_v2.2"/>
   <project name="libsophon" revision="c2ccf60eea808f42400785502dbf473489f8cdf1" upstream="bm1688" dest-branch="bm1688"/>
   <project name="linux-common" revision="93d40c8b064fecb4f2c628214632c3aa007c3b53" upstream="bm1688_v2.2" dest-branch="bm1688_v2.2"/>
-  <project name="linux_5.10" revision="b103a7bfad571deececf6e2fc70680028e1df863" upstream="bm1688_v2.2" dest-branch="bm1688_v2.2"/>
+  <project name="linux_5.10" revision="191803b3903cd93de02f6fe851c4ebda69f6b542" upstream="bm1688_v2.2" dest-branch="bm1688_v2.2"/>
   <project name="middleware" revision="432a840be6b3a3601310437a14747cc8082323f9" upstream="bm1688" dest-branch="bm1688"/>
   <project name="osdrv" revision="6ec7ce3199186e5d29e2c96f8d6e25fae7038c40" upstream="bm1688" dest-branch="bm1688"/>
   <project name="oss" revision="2a48130226c06a2ad0dc303dc7d146da92cdfdd3" upstream="master" dest-branch="master"/>
