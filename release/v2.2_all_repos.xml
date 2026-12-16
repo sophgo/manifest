@@ -13,8 +13,8 @@
   <project name="isp" path="middleware/v2/modules/isp" revision="bed0c29d5bc02d14cf011b076dea75898c9fb0b0" upstream="bm1688" dest-branch="bm1688"/>
   <project name="isp-tool-daemon" revision="3903251432478b076d894fc2f8361f73b435f51d" upstream="bm1688" dest-branch="bm1688"/>
   <project name="isp_tuning" revision="f392a99abd9d10ad92b0e3a26979f1a52cd6c72f" upstream="bm1688" dest-branch="bm1688"/>
-  <project name="libsophav" path="libsophon/libsophav" revision="018c3140404659074557b4c324ea8d48c670407d" upstream="bm1688" dest-branch="bm1688"/>
-  <project name="libsophav" path="sophon_media/libsophav" revision="018c3140404659074557b4c324ea8d48c670407d" upstream="bm1688" dest-branch="bm1688"/>
+  <project name="libsophav" path="libsophon/libsophav" revision="3d0658d6b287a33baa3ab26661f80b957791a755" upstream="bm1688_v2.2" dest-branch="bm1688_v2.2"/>
+  <project name="libsophav" path="sophon_media/libsophav" revision="3d0658d6b287a33baa3ab26661f80b957791a755" upstream="bm1688_v2.2" dest-branch="bm1688_v2.2"/>
   <project name="libsophon" revision="c2ccf60eea808f42400785502dbf473489f8cdf1" upstream="bm1688" dest-branch="bm1688"/>
   <project name="linux-common" revision="ca8e7e389f2e47d4bc59d47daac766a874094b82" upstream="linux-6.12.y" dest-branch="linux-6.12.y"/>
   <project name="linux_5.10" revision="b103a7bfad571deececf6e2fc70680028e1df863" upstream="bm1688_v2.2" dest-branch="bm1688_v2.2"/>
