@@ -10,8 +10,8 @@
   <project name="host-tools" revision="103c66f126fa98fcaa8b54f37fa06f6b293fd074" upstream="master" dest-branch="master"/>
   <project name="isp" path="middleware/v2/modules/isp" revision="48cbf69d43a7f5bfd98dc8eeeacf5c5525172ddf" upstream="edge_dev" dest-branch="edge_dev"/>
   <project name="isp_tuning" revision="bf0a2ae27a56ffdfb6e4dc64cd1073c20e9b75b0" upstream="edge_dev" dest-branch="edge_dev"/>
-  <project name="libsophav" path="libsophon/libsophav" revision="6bf6fcb34c3758fe09f75a26373bcc5d63eab79f" upstream="edge_dev" dest-branch="edge_dev"/>
-  <project name="libsophav" path="sophon_media/libsophav" revision="6bf6fcb34c3758fe09f75a26373bcc5d63eab79f" upstream="edge_dev" dest-branch="edge_dev"/>
+  <project name="libsophav" path="libsophon/libsophav" revision="60a1da571e7df72110cdfe3b193492252a9fa2cc" upstream="edge_dev" dest-branch="edge_dev"/>
+  <project name="libsophav" path="sophon_media/libsophav" revision="60a1da571e7df72110cdfe3b193492252a9fa2cc" upstream="edge_dev" dest-branch="edge_dev"/>
   <project name="libsophon" revision="1527b009911135fa673ef202d2809755d0721a6b" upstream="edge_dev" dest-branch="edge_dev"/>
   <project name="linux-common" revision="97f44e39f4060f895fa4581bc50b0b238a66312c" upstream="linux-6.12.y" dest-branch="linux-6.12.y"/>
   <project name="linux_5.10" revision="fe375639c17c6ea73dde61aee4baac9d7613d8b4" upstream="edge_dev" dest-branch="edge_dev"/>
