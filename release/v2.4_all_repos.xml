@@ -13,8 +13,8 @@
   <project name="libsophav" path="libsophon/libsophav" revision="6bf6fcb34c3758fe09f75a26373bcc5d63eab79f" upstream="edge_dev" dest-branch="edge_dev"/>
   <project name="libsophav" path="sophon_media/libsophav" revision="6bf6fcb34c3758fe09f75a26373bcc5d63eab79f" upstream="edge_dev" dest-branch="edge_dev"/>
   <project name="libsophon" revision="1527b009911135fa673ef202d2809755d0721a6b" upstream="edge_dev" dest-branch="edge_dev"/>
-  <project name="linux-common" revision="9dc5054c4375d27c4d7ffd85b0cdbbe0aab99cf8" upstream="linux-6.12.y" dest-branch="linux-6.12.y"/>
-  <project name="linux_5.10" revision="21cd33f748bdbecc7229203b0f1c4063f6e02945" upstream="edge_dev" dest-branch="edge_dev"/>
+  <project name="linux-common" revision="97f44e39f4060f895fa4581bc50b0b238a66312c" upstream="linux-6.12.y" dest-branch="linux-6.12.y"/>
+  <project name="linux_5.10" revision="fe375639c17c6ea73dde61aee4baac9d7613d8b4" upstream="edge_dev" dest-branch="edge_dev"/>
   <project name="middleware" revision="0f13e084318d0c5181c757e030a60bd0f42f052b" upstream="edge_dev" dest-branch="edge_dev"/>
   <project name="osdrv" revision="637997284d58ee9018460327a4d0c4ee15160e78" upstream="edge_dev" dest-branch="edge_dev"/>
   <project name="oss" revision="a9b8282e46bcacb02cf2592c81ac4d5a58cb8e05" upstream="master" dest-branch="master"/>
